@@ -1,0 +1,10 @@
+object_id,layer,z_mm,x_plate_mm,y_plate_mm,support_role,wall_role,support_line,wall_line
+202,2,0.16,77.657584,107.969057,Support transition,Outer wall,16781,18835
+202,2,0.16,77.520273,108.038727,Support transition,Outer wall,16782,18832
+202,2,0.16,77.214000,108.207032,Support transition,Outer wall,16784,18827
+202,2,0.16,76.906000,108.387387,Support transition,Outer wall,16786,18825
+202,2,0.16,76.599000,108.566373,Support transition,Outer wall,16789,18823
+202,2,0.16,76.292000,108.740771,Support transition,Outer wall,16791,18823
+202,2,0.16,75.985000,108.914585,Support transition,Outer wall,16793,18823
+202,6,0.40,51.549084,135.884655,Support transition,Overhang wall,38946,41119
+202,6,0.40,51.612656,135.994472,Support transition,Overhang wall,38947,41119
